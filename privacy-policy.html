@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trela — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; --text: #1a1a1a; --muted: #555; --bg: #fafafa; --card: #fff; --accent: #5865f2; }
+    @media (prefers-color-scheme: dark) {
+      :root { --text: #ececec; --muted: #aaa; --bg: #111214; --card: #1e1f22; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.6; color: var(--text); background: var(--bg); }
+    main { max-width: 820px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    .card { background: var(--card); border-radius: 12px; padding: 2rem; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    h1 { margin-top: 0; font-size: 1.75rem; }
+    h2 { margin-top: 2rem; font-size: 1.15rem; }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); font-size: 0.95rem; }
+    a { color: var(--accent); }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    ul { padding-left: 1.25rem; }
+    code { font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav><a href="terms-of-service.html">Terms of Service</a></nav>
+    <article class="card">
+      <h1>Privacy Policy</h1>
+      <p class="muted"><strong>Trela</strong><br>Last updated: June 25, 2026</p>
+
+      <p>This Privacy Policy describes how <strong>Trela</strong>, a Discord bot application, processes information when it is installed in a Discord server. Trela is operated by its developer/operator (“we”, “us”). Discord servers that add Trela are operated by their own administrators (“server staff”), who control most moderation and configuration settings.</p>
+
+      <h2>1. Scope</h2>
+      <p>This policy applies to data processed by Trela through the Discord API. It does not replace Discord’s own Privacy Policy or a Discord server’s rules. If you use Discord, you are also subject to <a href="https://discord.com/privacy" rel="noopener">Discord’s Privacy Policy</a>.</p>
+
+      <h2>2. Information We Process</h2>
+      <p>Depending on which features a server enables, the bot may store and process the following categories of data in a local SQLite database on the machine hosting the bot:</p>
+      <ul>
+        <li><strong>Discord identifiers:</strong> user IDs, role IDs, channel IDs, guild (server) IDs, message IDs.</li>
+        <li><strong>Profile information from Discord:</strong> usernames, display names, avatars, account creation dates (for join screening and alt detection), and role membership.</li>
+        <li><strong>Age verification data:</strong> dates of birth submitted through ticket-hub flows, evidence descriptions, verification status, assigned age roles, and related staff confirmations.</li>
+        <li><strong>Moderation records:</strong> warnings, mutes, kicks, bans, mod cases, mod notes, appeal tokens, confirmation actions, and enforcement outcomes.</li>
+        <li><strong>Ticket and transcript data:</strong> support, report, verify, and appeal ticket metadata; message content and attachments referenced in transcripts; ticket open/close events.</li>
+        <li><strong>Security and anti-abuse data:</strong> anti-nuke heat, prison/saved-role snapshots, join-gate screening results, invite usage tracking, mass-join alerts, high-risk action confirmations, raid mode state, and username blacklist matches.</li>
+        <li><strong>Staff and community features:</strong> staff on-duty status, staff vouches, scheduled announcements, ping tracking, XP/level progress, giveaway entries, permission-loan offers, and server configuration snapshots.</li>
+        <li><strong>Content monitoring (when enabled):</strong> matched message text for age-disclosure detection, spam/automation triggers, advertisement monitoring, and 18+ browse session metadata from age-restricted channels only (tags searched, saved items, session state).</li>
+        <li><strong>Operational logs:</strong> timestamps, action reasons, staff user IDs who resolved confirmations, and technical error logs on the host system.</li>
+      </ul>
+
+      <h2>3. How We Use Information</h2>
+      <p>Data is used only to provide bot functionality requested by server administrators, including:</p>
+      <ul>
+        <li>Assigning and maintaining age-based roles and birthday upgrades</li>
+        <li>Opening, managing, and logging tickets and appeals</li>
+        <li>Enforcing server rules, anti-raid/anti-nuke protections, and staff workflows</li>
+        <li>Sending DMs or channel messages configured by server staff (warnings, welcome messages, reminders, announcements)</li>
+        <li>Generating staff confirmations in configured confirmation channels</li>
+        <li>Detecting policy violations such as under-age verification, age mismatches, or suspicious joins</li>
+      </ul>
+
+      <h2>4. Legal Bases &amp; Server Responsibility</h2>
+      <p>For most processing, server administrators decide whether to enable features and are responsible for informing their members and complying with applicable law. Sensitive data such as dates of birth should only be collected where server staff have a lawful basis to do so and have posted appropriate server rules.</p>
+
+      <h2>5. Data Sharing</h2>
+      <ul>
+        <li><strong>Discord:</strong> The bot communicates through Discord’s API to display messages, assign roles, and perform moderation actions.</li>
+        <li><strong>Server staff:</strong> Data may be visible to authorized moderators and administrators in logs, tickets, confirmation channels, panels, and transcripts.</li>
+        <li><strong>Third-party APIs (optional 18+ features):</strong> When enabled, Trela’s 18+ browsing helpers may only be used in age-restricted channels and may query external image-board APIs using search terms you provide. Those requests are subject to the third party’s policies.</li>
+        <li>We do not sell personal information.</li>
+      </ul>
+
+      <h2>6. Data Retention</h2>
+      <p>Retention depends on server configuration and ongoing moderation needs. Records may remain until deleted by server staff, until a ticket/transcript is purged, until warnings expire, until appeals are resolved, or until the bot is removed from a server. Ban schedules, age records, and imprisonment snapshots may persist until manually cleared or automatically expired by configured bot logic.</p>
+
+      <h2>7. Data Location &amp; Security</h2>
+      <p>Data is stored locally in <code>roles_handler.db</code> on the system running the bot instance, not in a centralized multi-tenant cloud operated by us unless the operator chooses to host it that way. Security depends on how the operator secures that host, file permissions, backups, and access controls.</p>
+
+      <h2>8. Your Rights &amp; Requests</h2>
+      <p>Because the bot is used inside individual Discord communities, requests to access, correct, or delete your data should usually be sent to the <strong>server administrators</strong> where you interact with the bot. You may also contact the bot operator using the contact method listed on the Discord application page or below.</p>
+      <p>We will assist server staff, where reasonably possible, with export or deletion of records stored by a given bot instance.</p>
+
+      <h2>9. Children &amp; Age-Related Processing</h2>
+      <p>The bot is designed for use in Discord communities that may restrict membership by age. It can process dates of birth, flag under-age users, restrict roles, place members in a prison role, and support staff ban decisions. Servers must not use the bot to unlawfully collect or process children’s data.</p>
+
+      <h2>10. International Users</h2>
+      <p>Discord and the bot operator may process data in countries where servers or infrastructure are located. By using servers that run this bot, you understand data may be transferred internationally.</p>
+
+      <h2>11. Changes to This Policy</h2>
+      <p>We may update this policy as features change. The “Last updated” date at the top will be revised when changes are posted.</p>
+
+      <h2>12. Contact</h2>
+      <p>Bot operator contact for privacy questions:<br>
+      <strong>Email:</strong> <a href="mailto:trelaprivacy@outlook.com">trelaprivacy@outlook.com</a></p>
+    </article>
+  </main>
+</body>
+</html>
